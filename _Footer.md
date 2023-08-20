@@ -1,0 +1,2 @@
+## # risos is not trademarked copyrighted etc etc in any form
+# disclaimer: version layout or versions them self`s are subject to change at any time. this is a open source project, and i am the only one developing it currently
